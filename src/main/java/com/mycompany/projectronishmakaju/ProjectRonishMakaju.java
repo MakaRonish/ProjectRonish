@@ -4,6 +4,8 @@
 
 package com.mycompany.projectronishmakaju;
 
+import java.util.Scanner;
+
 /**
  *
  * @author ronis
@@ -11,6 +13,9 @@ package com.mycompany.projectronishmakaju;
 public class ProjectRonishMakaju {
 
     public static void main(String[] args) {
-        System.out.println("Feature: Initial setup completed");
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter your name: ");
+        String name = input.nextLine();
+        System.out.println("Hello, " + name + "! Welcome to the app.");
     }
 }
