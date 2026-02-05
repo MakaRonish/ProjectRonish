@@ -11,7 +11,6 @@ package com.mycompany.projectronishmakaju;
 public class ProjectRonishMakaju {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
-        System.out.println("Initial");
+        System.out.println("Feature: Initial setup completed");
     }
 }
